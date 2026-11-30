@@ -18,3 +18,8 @@ figure img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cove
  .feature{grid-column:1/-1}
  .feature img{aspect-ratio:auto}
 }
+
+.download{padding:clamp(20px,4vw,70px) 1.1% clamp(46px,7vw,110px)}
+.download a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;border:1px solid currentColor;color:inherit;font-size:clamp(16px,1.7vw,27px);font-weight:700;line-height:1;text-decoration:none}
+.download a:hover,.download a:focus-visible{color:#000;background:#f3ede4;border-color:#f3ede4}
+@media(max-width:640px){.download{padding-inline:12px}}
