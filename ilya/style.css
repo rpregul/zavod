@@ -1,0 +1,20 @@
+*{box-sizing:border-box}
+html{background:#000;color:#f3ede4;font-family:Helvetica,Arial,sans-serif}
+body{margin:0}
+main{margin:auto;max-width:1920px}
+.masthead{position:relative;isolation:isolate;padding:clamp(44px,8.6vw,154px) 1.1% 0;overflow:hidden}
+h1{position:relative;margin:0;line-height:0}
+h1 svg{display:block;width:100%;height:auto;overflow:visible;fill:currentColor;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:900;font-size:124px;letter-spacing:-3px}
+.cutout{position:absolute;left:62%;top:clamp(15px,2.3vw,40px);width:clamp(104px,17vw,310px);height:auto;pointer-events:none;z-index:1}
+.masthead p{position:relative;z-index:2;text-align:right;font-weight:400;font-size:clamp(12px,2.3vw,40px);letter-spacing:-.035em;line-height:1;margin:clamp(53px,10vw,164px) 6.5% clamp(13px,2vw,33px) 0}
+.gallery{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(8px,1.2vw,21px);row-gap:clamp(17px,3vw,46px);padding-bottom:32px}
+figure{margin:0;min-width:0}
+figure img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+@media(max-width:640px){
+ .masthead{padding-top:19vw}
+ .cutout{left:61%;top:5vw;width:25vw}
+ .masthead p{margin-top:16vw;margin-right:4%;font-size:clamp(11px,3.2vw,20px)}
+ .gallery{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;row-gap:12px}
+ .feature{grid-column:1/-1}
+ .feature img{aspect-ratio:auto}
+}
