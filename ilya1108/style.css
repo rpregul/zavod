@@ -1,0 +1,25 @@
+*{box-sizing:border-box}
+html{background:#000;color:#f3ede4;font-family:Helvetica,Arial,sans-serif}
+body{margin:0}
+main{margin:auto;max-width:1920px}
+.masthead{position:relative;isolation:isolate;padding:clamp(42px,7.5vw,135px) 1.1% 0;overflow:hidden}
+h1{position:relative;margin:0;line-height:0}
+h1 svg{display:block;width:100%;height:auto;overflow:visible;fill:currentColor;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:900;font-size:184px;letter-spacing:-5px}
+.cutout{position:absolute;right:6%;top:clamp(10px,1.6vw,30px);width:clamp(150px,39vw,720px);height:auto;pointer-events:none;z-index:1}
+.masthead p{position:relative;z-index:2;text-align:left;font-weight:400;font-size:clamp(12px,2.3vw,40px);letter-spacing:-.035em;line-height:1;margin:0 0 clamp(13px,2vw,33px)}
+.gallery{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(8px,1.2vw,21px);row-gap:clamp(17px,3vw,46px);padding-bottom:32px}
+figure{margin:0;min-width:0}
+figure img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+@media(max-width:640px){
+ .masthead{padding-top:17vw}
+ .cutout{right:5%;top:3vw;width:46vw}
+ .masthead p{font-size:clamp(11px,3.2vw,20px)}
+ .gallery{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;row-gap:12px}
+ .feature{grid-column:1/-1}
+ .feature img{aspect-ratio:auto}
+}
+
+.download{padding:clamp(20px,4vw,70px) 1.1% clamp(46px,7vw,110px)}
+.download a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;border:1px solid currentColor;color:inherit;font-size:clamp(16px,1.7vw,27px);font-weight:700;line-height:1;text-decoration:none}
+.download a:hover,.download a:focus-visible{color:#000;background:#f3ede4;border-color:#f3ede4}
+@media(max-width:640px){.download{padding-inline:12px}}
