@@ -184,6 +184,11 @@ export async function openSubscription(store, { plan: selected = null } = {}) {
         });
         return;
       }
+      if (sub.active && sub.paid_until === 'infinity') {
+        s.node.innerHTML = '<h3 class="sheet__title">Бессрочный доступ</h3><p class="sheet__text">Доступ ко всем упражнениям открыт без подписки и списаний.</p><button class="link" data-close>Закрыть</button>';
+        bindClose();
+        return;
+      }
       if (sub.active) {
         s.node.innerHTML = `<h3 class="sheet__title">${sub.plan === 'family' ? 'Семейная подписка' : 'Ваша подписка'}</h3>
           <p class="sheet__text"><b>Доступ до ${date(sub.paid_until)}</b><br>${sub.family_member ? 'Ваш доступ оплачен владельцем семейной подписки.'
